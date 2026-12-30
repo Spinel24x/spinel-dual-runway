@@ -2,4 +2,6 @@ FROM python:3.12-slim
 WORKDIR /app
 COPY app.py requirements.txt ./
 ENV PYTHONUNBUFFERED=1
+EXPOSE 8080
+USER 1000
 CMD ["python", "app.py"]

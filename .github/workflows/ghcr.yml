@@ -20,4 +20,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/spinel24x/spinel-dual:latest
+          tags: ghcr.io/spinel24x/spinel-dual-runway:latest
